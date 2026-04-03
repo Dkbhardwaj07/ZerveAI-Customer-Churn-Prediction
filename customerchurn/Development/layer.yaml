@@ -1,0 +1,305 @@
+id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+name: Development
+type: 1
+canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+blocks:
+- auto_size: false
+  canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  compute_settings:
+    compute_environment_type: 1
+  description: Loads telco churn data, cleans & encodes features, trains logistic
+    regression model, creates prediction function
+  height: 1000
+  id: 39a636cf-9011-4571-b3dc-34f1c4a352b9
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  name: load_telco_data
+  parent_id: null
+  properties: {}
+  status: 3
+  type: 1
+  variables: null
+  width: 1600
+  x: 0
+  y: 0
+- auto_size: false
+  canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  compute_settings:
+    compute_environment_type: 1
+  description: Creates dual-axis chart comparing payment method customer counts and
+    churn rates
+  height: 1000
+  id: 46af26b0-4b31-423b-84e0-b14dcbb87db8
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  name: viz.payment_method
+  parent_id: null
+  properties: {}
+  status: 3
+  type: 1
+  variables: null
+  width: 1600
+  x: 2000
+  y: 7000
+- auto_size: false
+  canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  compute_settings:
+    compute_environment_type: 1
+  description: Scatter plot comparing customer tenure and monthly charges, color-coded
+    by churn status
+  height: 1000
+  id: 505b4d9a-a79d-494b-b84b-cf04a975658b
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  name: viz.tenure_analysis
+  parent_id: null
+  properties: {}
+  status: 3
+  type: 1
+  variables: null
+  width: 1600
+  x: 2000
+  y: 2800
+- auto_size: false
+  canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  compute_settings:
+    compute_environment_type: 1
+  description: Creates grouped bar chart comparing churn rates across internet service
+    types
+  height: 1000
+  id: 6528f1f2-c1f8-48c8-94ca-d210a5713e5f
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  name: viz.service_breakdown
+  parent_id: null
+  properties: {}
+  status: 3
+  type: 1
+  variables: null
+  width: 1600
+  x: 2000
+  y: 5600
+- auto_size: false
+  canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  compute_settings:
+    compute_environment_type: 1
+  description: Visualizes churn rate by contract type with an interactive bar chart
+  height: 1000
+  id: 65a5deb0-b3ee-4172-a468-f6395286fdb0
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  name: viz.contract_churn
+  parent_id: null
+  properties: {}
+  status: 3
+  type: 1
+  variables: null
+  width: 1600
+  x: 2000
+  y: 4200
+- auto_size: false
+  canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  compute_settings:
+    compute_environment_type: 1
+  description: Visualizes model's churn probability predictions across test set with
+    decision threshold
+  height: 1000
+  id: 671fcd7c-c24e-436a-8c79-c2f4f230337c
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  name: viz.model_predictions
+  parent_id: null
+  properties: {}
+  status: 3
+  type: 1
+  variables: null
+  width: 1600
+  x: 8000
+  y: 3300
+- auto_size: false
+  canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  compute_settings: null
+  description: ''
+  height: 1000
+  id: 68069916-1b7b-4944-9974-72ba365d4967
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  name: input_block
+  parent_id: null
+  properties: {}
+  status: 3
+  type: 17
+  variables: null
+  width: 1600
+  x: 0
+  y: 500
+- auto_size: false
+  canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  compute_settings: null
+  description: ''
+  height: 1000
+  id: 6ddee940-b0e0-4a36-9e0c-09b6e38b2d64
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  name: output_block
+  parent_id: null
+  properties: {}
+  status: 3
+  type: 18
+  variables: null
+  width: 1600
+  x: 4000
+  y: 1900
+- auto_size: false
+  canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  compute_settings:
+    compute_environment_type: 1
+  description: Validates end-to-end churn prediction workflow by checking variable
+    flow through input, function, and output blocks
+  height: 1000
+  id: 75c3d1c4-fd17-4515-900f-97e453ee3444
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  name: test_complete_flow
+  parent_id: null
+  properties: {}
+  status: 3
+  type: 1
+  variables: null
+  width: 1600
+  x: 6000
+  y: 1900
+- auto_size: false
+  canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  compute_settings:
+    compute_environment_type: 1
+  description: Visualizes customer churn distribution with a donut chart showing churned
+    vs. non-churned customers
+  height: 1000
+  id: a8e1da23-064e-4a5f-addd-48abcb481a0c
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  name: viz.churn_overview
+  parent_id: null
+  properties: {}
+  status: 3
+  type: 1
+  variables: null
+  width: 1600
+  x: 2000
+  y: 1400
+- auto_size: false
+  canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  compute_settings:
+    compute_environment_type: 1
+  description: Defines and tests churn prediction function using trained logistic
+    regression model on customer attributes
+  height: 1000
+  id: a9ea2319-a731-40c5-bb33-400e723926b7
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  name: churn_model.predict_churn_function
+  parent_id: null
+  properties: {}
+  status: 3
+  type: 1
+  variables: null
+  width: 1600
+  x: 2000
+  y: 0
+- auto_size: false
+  canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  compute_settings:
+    compute_environment_type: 1
+  description: Verifies churn prediction outputs and confirms variable serialization
+    for downstream blocks
+  height: 1000
+  id: bd1aa92f-e6b8-4501-b7af-be2af09146cb
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  name: churn_model.verify_outputs
+  parent_id: null
+  properties: {}
+  status: 3
+  type: 1
+  variables: null
+  width: 1600
+  x: 4000
+  y: 0
+- auto_size: false
+  canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  compute_settings:
+    compute_environment_type: 1
+  description: Creates 2x2 interactive dashboard with churn distribution pie, contract
+    type breakdown, tenure histogram, and monthly charges box plot
+  height: 1000
+  id: db2ea517-e3f3-4c48-b4da-ab97ab99aeb1
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  name: viz.interactive_dashboard
+  parent_id: null
+  properties: {}
+  status: 3
+  type: 1
+  variables: null
+  width: 1600
+  x: 2000
+  y: 8400
+edges:
+- canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  id: 0139fc4e-e18b-4198-9b3f-6f88fb54a2ce
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  source: 39a636cf-9011-4571-b3dc-34f1c4a352b9
+  target: 671fcd7c-c24e-436a-8c79-c2f4f230337c
+- canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  id: 03b15a95-4e9d-4d54-b4a3-422af353aa73
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  source: 39a636cf-9011-4571-b3dc-34f1c4a352b9
+  target: 65a5deb0-b3ee-4172-a468-f6395286fdb0
+- canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  id: 0b34b70a-0bb4-4aae-a1d7-0bd581fd271a
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  source: 39a636cf-9011-4571-b3dc-34f1c4a352b9
+  target: 68069916-1b7b-4944-9974-72ba365d4967
+- canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  id: 11b535e9-2414-439a-adef-2e8325bb9a58
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  source: 68069916-1b7b-4944-9974-72ba365d4967
+  target: 6ddee940-b0e0-4a36-9e0c-09b6e38b2d64
+- canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  id: 532a8269-25ab-4804-97b2-c4c887dd3d01
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  source: a9ea2319-a731-40c5-bb33-400e723926b7
+  target: 6ddee940-b0e0-4a36-9e0c-09b6e38b2d64
+- canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  id: 55dfcf2b-903b-4bb5-bf18-daf4f0a93b90
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  source: 39a636cf-9011-4571-b3dc-34f1c4a352b9
+  target: db2ea517-e3f3-4c48-b4da-ab97ab99aeb1
+- canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  id: 6ae4675d-873f-40a4-99aa-c3a0ca55f62e
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  source: 39a636cf-9011-4571-b3dc-34f1c4a352b9
+  target: 6528f1f2-c1f8-48c8-94ca-d210a5713e5f
+- canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  id: 77564343-82e6-4892-80b8-bcec745547b4
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  source: a9ea2319-a731-40c5-bb33-400e723926b7
+  target: bd1aa92f-e6b8-4501-b7af-be2af09146cb
+- canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  id: 89cf6cd0-dfa8-4d4c-8fd1-d25e90e89ff7
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  source: 75c3d1c4-fd17-4515-900f-97e453ee3444
+  target: 671fcd7c-c24e-436a-8c79-c2f4f230337c
+- canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  id: aefea834-0fb3-4a76-a403-ce91e21e7421
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  source: 39a636cf-9011-4571-b3dc-34f1c4a352b9
+  target: 505b4d9a-a79d-494b-b84b-cf04a975658b
+- canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  id: b072dfeb-fded-421d-a81a-218eb14dbead
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  source: 6ddee940-b0e0-4a36-9e0c-09b6e38b2d64
+  target: 75c3d1c4-fd17-4515-900f-97e453ee3444
+- canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  id: b25787be-6dbf-4aea-9217-b583f4049179
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  source: 39a636cf-9011-4571-b3dc-34f1c4a352b9
+  target: a8e1da23-064e-4a5f-addd-48abcb481a0c
+- canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  id: c6972470-8ccf-4644-b6f3-b87cadd37b3f
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  source: 39a636cf-9011-4571-b3dc-34f1c4a352b9
+  target: 46af26b0-4b31-423b-84e0-b14dcbb87db8
+- canvas_id: 6a2d8f8f-1ce5-40a0-8eba-75f2d12e9f9b
+  id: df0f74bd-fc83-46bf-935a-299d525a773a
+  layer_id: f4d49ad6-7869-49a4-ad44-f7a56710bb70
+  source: 39a636cf-9011-4571-b3dc-34f1c4a352b9
+  target: a9ea2319-a731-40c5-bb33-400e723926b7
